@@ -1,0 +1,140 @@
+@import url(fonts.css);
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    font-family: 'Poppins', sans-serif !important;
+}
+.body {
+    width: 100%;
+    background: black;
+}
+:root {
+    --border-color: #cccccc;
+}
+.cont {
+    width: 100%;
+    height: 100vh;
+    background: url(../backgrounds/bg1.jpg);
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.link-txt {
+    margin-bottom: 0px;
+    white-space: nowrap;
+    transition: 0.3s;
+    animation: none;
+    animation-delay: -2s;
+}
+.link {
+    width: 145px;
+    height: 64px;
+    font-size: 20px;
+    margin-top: 30px;
+    color: white;
+    background: #434343;
+    transition: 300ms;
+    overflow: hidden;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+.link:hover {
+    width: 190px;
+    color: white;
+    text-decoration: none;
+}
+.desc {
+    margin: 0 30px 20px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+}
+.cursor-border {
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 50%;
+    position: fixed;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 5;
+    transition: 170ms;
+}
+.swiper-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: none;
+    position: relative;
+    font-size: 14px;
+    color: #000;
+    margin: 0;
+    padding: 0;
+}
+.swiper {
+  width: 600px;
+  height: 377px;
+}
+.swiper-slide {
+    border-radius: 40px;
+    box-shadow: 0px 0px 59px 33px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(30px);
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    border: 2px solid var(--border-color);
+}
+.swiper-imgs {
+    display: block;
+    width: 102%;
+    height: 103%;
+    margin-left: -1%;
+    margin-top: -1%;
+    pointer-events: none;
+}
+.footer {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+    padding: 0 56px 36px 56px;
+}
+.footer-img {
+    width: 99px;
+}
+.footer-txt {
+    font-size: 20px;
+    color: white;
+    margin: 0 0 0 30px;
+}
+.fisize  {
+    height: 36px;
+}
+.footer-icon {
+    margin: 13px;
+    transition: 0.3s;
+}
+.footer-icon-hover {
+    position: absolute;
+    opacity: 0;
+    transition: 0.3s;
+}
+.footer-link {
+    font-size: 0;
+    transition: 0.3s;
+}
+.footer-link:hover {
+    text-decoration: none;
+}
+
+@keyframes tricker {
+    0% {
+        transform: translateX(150%);
+    }
+    100% {
+        transform: translateX(-150%);
+    }
+}

@@ -1,0 +1,139 @@
+@media(max-width: 1280px) {
+    * {
+        cursor: auto !important;
+    }
+    .cursor-dot {
+        display: none;
+    }
+    .cursor-border {
+        display: none;
+    }
+}
+@media(max-width: 900px) {
+    .swiper {
+        width: 400px;
+        height: 251px;
+    }
+    .link {
+        width: 120px;
+        height: 50px;
+        font-size: 16px;
+    }
+    .link:hover {
+        width: 145px;
+    }
+}
+@media(max-width: 665px) {
+    .footer-img {
+        width: 70px;
+    }
+    .footer-txt {
+        font-size: 14px;
+    }
+    .fisize {
+        height: 28px;
+    }
+}
+@media(max-width: 630px) {
+    .swiper-slide {
+        border-radius: 25px;
+        border: 2px solid var(--border-color);
+    }
+    .swiper {
+        width: 300px;
+        height: 190px;
+    }
+}
+@media(max-width: 545px) {
+    .footer-img {
+        width: 60px;
+    }
+    .footer-txt {
+        font-size: 12px;
+        margin-left: 25px;
+    }
+    .footer-icon {
+        margin: 10px;
+    }
+    .fisize {
+        height: 20px;
+    }
+    .link {
+        width: 100px;
+        height: 40px;
+        font-size: 12px;
+    }
+    .link:hover {
+        width: 130px;
+    }
+}
+@media(max-width: 480px) {
+    .link {
+        width: 120px;
+        height: 50px;
+        font-size: 16px;
+    }
+    .link:hover {
+        width: 145px;
+    }
+    .swiper-slide {
+        border-radius: 20px;
+    }
+    .swiper {
+        height: 529px;
+        width: 332px;
+    }
+    .swiper-imgs {
+        transform: rotate(90deg);
+        width: 532px;
+        height: 332px;
+        margin: 29% -31%;
+    }
+    .cont {
+        height: 100vh;
+        padding-top: 25%;
+        box-shadow: inset 0px -40px 50px -10px black;
+    }
+    .bar {
+        margin-bottom: 103px;
+    }
+    .footer {
+        background: #000;
+        bottom: -250px;
+        flex-direction: column;
+    }
+    .footer-left {
+        flex-direction: column;
+    }
+    .footer-img {
+        width: 100px;
+    }
+    .footer-txt {
+        font-size: 20px;
+        margin: 10px auto 39px;
+    }
+    .fisize {
+        height: 36px;
+        margin: 0 15px;
+    }
+}
+@media(max-width: 380px) {
+    .swiper {
+        height: 390px;
+        width: 244px;
+    }
+    .swiper-imgs {
+        width: 390px;
+        height: 244px;
+    }
+}
+@media(max-height: 755px) {
+    .cont {
+        height: 100vh;
+        padding-top: 0;
+        box-shadow: inset 0px -40px 50px -10px black;
+    }
+    .bar {
+        margin-bottom: 0;
+    }
+}
